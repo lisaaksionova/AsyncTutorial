@@ -1,0 +1,16 @@
+﻿{
+  "Locations": [
+    {
+      "UserId": 1,
+        "Location": "Hyrule"
+    },
+    {
+        "UserId": 2,
+        "Location": "Mushroom Kingdom"
+    },
+    {
+        "UserId": 3,
+        "Location": "Animal Crossing Island"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@AsyncProgrammingTutorial_HostAddress = http://localhost:5066
+
+GET {{AsyncProgrammingTutorial_HostAddress}}/api/UserInfoSync/user-info
+Accept: application/json
+
+###

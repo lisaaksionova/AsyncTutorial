@@ -1,0 +1,16 @@
+﻿{
+  "Games": [
+    {
+      "UserId": 1,
+      "FavouriteGame": "The Legend of Zelda: Breath of the Wild"
+    },
+    {
+      "UserId": 2,
+      "FavouriteGame": "Super Mario Odyssey"
+    },
+    {
+      "UserId": 3,
+      "FavouriteGame": "Animal Crossing: New Horizons"
+    }
+  ]
+}
